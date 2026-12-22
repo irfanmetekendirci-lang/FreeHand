@@ -49,7 +49,7 @@ FreeHand/
 
 ### 1. Repoyu Klonlayın
 ```bash
-git clone [https://github.com/KULLANICI_ADIN/FreeHand.git](https://github.com/KULLANICI_ADIN/FreeHand.git)
+git clone https://github.com/irfanmetekendirci-lang/FreeHand.git
 cd FreeHand
 ```
 
